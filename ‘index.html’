@@ -1,0 +1,2025 @@
+```html
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BAPPY FREE FIRE TOP UP — Bangladesh Instant UID Store</title>
+  <style>
+    :root {
+      --bg: #0f0f14;
+      --surface: #181822;
+      --surface-soft: #221c35;
+      --purple: #8b5cf6;
+      --purple-dark: #6d28d9;
+      --purple-light: #a78bfa;
+      --purple-border: #352b54;
+      --text: #f5f3ff;
+      --muted: #a8a2c2;
+      --bkash: #e2136e;
+      --nagad: #f6921e;
+      --wa: #16a34a;
+      --danger: #ef4444;
+      --radius: 16px;
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans Bengali', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 92px;
+      overflow-x: hidden;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 14px;
+    }
+    /* Top Navbar */
+    .topbar {
+      background: rgba(24, 24, 34, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--purple-border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--purple-dark), var(--purple));
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 18px;
+      box-shadow: 0 4px 12px rgba(139, 92, 246, 0.35);
+    }
+    .brand h1 {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+      color: #fff;
+    }
+    .brand span {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .nav-btn {
+      background: var(--purple);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #3b0764 0%, #5b21b6 55%, #7c3aed 100%);
+      color: #fff;
+      border-radius: 20px;
+      padding: 20px 18px;
+      margin-top: 10px;
+      box-shadow: 0 12px 30px rgba(91, 33, 182, 0.35);
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .hero h2 {
+      font-size: 22px;
+      font-weight: 900;
+      letter-spacing: 0.4px;
+      margin-bottom: 6px;
+    }
+    .hero p {
+      font-size: 13px;
+      color: #ede9fe;
+      margin-bottom: 14px;
+    }
+    .guide-box {
+      background: rgba(15, 15, 20, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+    }
+    .guide-box h3 {
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fde047;
+    }
+    .guide-box ol {
+      padding-left: 18px;
+      font-size: 12.5px;
+      color: #f5f3ff;
+    }
+    .guide-box li { margin-bottom: 3px; }
+    .pay-cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 520px) {
+      .pay-cards { grid-template-columns: 1fr 1fr; }
+    }
+    .pay-card {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--purple-border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .pay-tag {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .pay-tag.bkash { color: #ff4d94; }
+    .pay-tag.nagad { color: #fbbf24; }
+    .pay-label {
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .pay-num {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: #fff;
+    }
+    .copy-btn {
+      background: var(--surface-soft);
+      color: var(--purple-light);
+      border: 1px solid var(--purple-border);
+      border-radius: 10px;
+      padding: 7px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .copy-btn:active { transform: scale(0.97); }
+    .support-strip {
+      margin-top: 10px;
+      background: rgba(15, 15, 20, 0.35);
+      border-radius: 12px;
+      padding: 9px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    /* Cards & Sections */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--purple-border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-top: 16px;
+      box-shadow: var(--shadow);
+    }
+    .step-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--purple-light);
+      background: var(--surface-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+    }
+    .sec-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: #fff;
+    }
+    .sec-sub {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 520px) {
+      .form-grid { grid-template-columns: 1.4fr 1fr; }
+    }
+    label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: var(--text);
+    }
+    input, select {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 12px;
+      border: 1.5px solid var(--purple-border);
+      font-size: 14px;
+      color: #fff;
+      background: var(--bg);
+      outline: none;
+    }
+    input:focus, select:focus {
+      border-color: var(--purple);
+      box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+    }
+    .uid-status {
+      margin-top: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .uid-status.valid { color: #4ade80; }
+    .uid-status.invalid { color: var(--danger); }
+
+    /* Category Banner Cards & Collapsible Price Lists */
+    .cat-block {
+      margin-top: 16px;
+      border: 1px solid var(--purple-border);
+      border-radius: 15px;
+      overflow: hidden;
+      background: var(--bg);
+    }
+    .cat-block:first-of-type {
+      margin-top: 6px;
+    }
+    .cat-banner-btn {
+      width: 100%;
+      border: none;
+      background: transparent;
+      padding: 0;
+      text-align: left;
+      cursor: pointer;
+      display: block;
+      color: inherit;
+    }
+    .diamond-banner-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 7;
+      overflow: hidden;
+      background: linear-gradient(135deg, #1e1b4b, #4c1d95);
+    }
+    .diamond-banner-wrap img,
+    .diamond-banner-wrap svg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .cat-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      background: var(--surface-soft);
+      gap: 8px;
+    }
+    .cat-header h4 {
+      font-size: 15px;
+      font-weight: 800;
+      color: #fff;
+    }
+    .cat-header span {
+      font-size: 11px;
+      color: var(--purple-light);
+      background: rgba(139, 92, 246, 0.16);
+      border: 1px solid var(--purple-border);
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .cat-body {
+      padding: 12px;
+    }
+    .pkg-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 9px;
+    }
+    @media (min-width: 540px) {
+      .pkg-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    .pkg-item {
+      border: 1.5px solid var(--purple-border);
+      background: var(--surface);
+      border-radius: 13px;
+      padding: 11px 10px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      position: relative;
+      color: var(--text);
+    }
+    .pkg-item:hover {
+      border-color: var(--purple-light);
+      background: #231e36;
+    }
+    .pkg-item.selected {
+      border-color: var(--purple);
+      background: var(--surface-soft);
+      box-shadow: 0 4px 14px rgba(139, 92, 246, 0.28);
+    }
+    .pkg-name {
+      font-size: 13px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 3px;
+    }
+    .pkg-detail {
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .pkg-price {
+      font-size: 14.5px;
+      font-weight: 900;
+      color: #c4b5fd;
+    }
+
+    /* Category Theme Banner Grid */
+    .theme-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 8px;
+    }
+    @media (min-width: 600px) {
+      .theme-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    .theme-card {
+      border: 1.5px solid var(--purple-border);
+      background: var(--bg);
+      border-radius: 16px;
+      overflow: hidden;
+      cursor: pointer;
+      text-align: left;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+    }
+    .theme-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--purple-light);
+      box-shadow: 0 10px 24px rgba(139, 92, 246, 0.25);
+    }
+    .theme-art {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      position: relative;
+      background: #141124;
+    }
+    .theme-art svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .theme-meta {
+      padding: 11px 12px;
+      background: var(--surface-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      flex: 1;
+      justify-content: space-between;
+    }
+    .theme-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: #fff;
+    }
+    .theme-sub {
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .theme-cta {
+      margin-top: 6px;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #fde047;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* Package Theme Banner Strip (above catalog cards) */
+    .theme-strip-wrap {
+      margin-top: 8px;
+      margin-bottom: 14px;
+      background: var(--bg);
+      border: 1px solid var(--purple-border);
+      border-radius: 16px;
+      padding: 10px;
+    }
+    .theme-strip-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--purple-light);
+      margin-bottom: 8px;
+      padding: 0 2px;
+    }
+    .theme-strip {
+      display: flex;
+      gap: 9px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: thin;
+      scrollbar-color: var(--purple) transparent;
+    }
+    .theme-strip-btn {
+      flex: 0 0 112px;
+      border: 1.5px solid var(--purple-border);
+      background: var(--surface);
+      border-radius: 13px;
+      overflow: hidden;
+      cursor: pointer;
+      padding: 0;
+      text-align: left;
+      color: #fff;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .theme-strip-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--fde047, #fde047);
+    }
+    .theme-strip-thumb {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      background: #141124;
+    }
+    .theme-strip-thumb img,
+    .theme-strip-thumb svg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .theme-strip-caption {
+      padding: 6px 7px;
+      font-size: 10.5px;
+      font-weight: 800;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      background: var(--surface-soft);
+    }
+
+    /* Top-Up List Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(8, 8, 14, 0.78);
+      backdrop-filter: blur(6px);
+      z-index: 80;
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 12px;
+    }
+    @media (min-width: 600px) {
+      .modal-backdrop { align-items: center; }
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-panel {
+      width: 100%;
+      max-width: 640px;
+      max-height: 86vh;
+      background: var(--surface);
+      border: 1.5px solid var(--purple);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+    }
+    .modal-head {
+      padding: 14px 16px;
+      background: linear-gradient(135deg, #3b0764, #5b21b6);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .modal-head h4 {
+      font-size: 16px;
+      font-weight: 900;
+      color: #fff;
+    }
+    .modal-head span {
+      font-size: 11.5px;
+      color: #ede9fe;
+      display: block;
+    }
+    .modal-close {
+      background: rgba(15, 15, 20, 0.45);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 10px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .modal-body {
+      padding: 14px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .topup-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--bg);
+      border: 1px solid var(--purple-border);
+      border-radius: 14px;
+      padding: 11px 13px;
+    }
+    .topup-row.selected {
+      border-color: var(--purple);
+      background: var(--surface-soft);
+    }
+    .topup-name {
+      font-size: 14px;
+      font-weight: 800;
+      color: #fff;
+    }
+    .topup-detail {
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    .topup-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .topup-price {
+      font-size: 15px;
+      font-weight: 900;
+      color: #fde047;
+      white-space: nowrap;
+    }
+    .order-btn {
+      background: linear-gradient(135deg, var(--purple-dark), var(--purple));
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 14px;
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(139, 92, 246, 0.35);
+    }
+    .order-btn:active { transform: scale(0.96); }
+
+    /* Payment & Summary */
+    .summary-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--purple-border);
+      border-radius: 13px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .method-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .method-btn {
+      border: 2px solid var(--purple-border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 10px;
+      font-weight: 800;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .method-btn.active-bkash {
+      border-color: var(--bkash);
+      background: rgba(226, 19, 110, 0.16);
+      color: #ff6aa6;
+    }
+    .method-btn.active-nagad {
+      border-color: var(--nagad);
+      background: rgba(246, 146, 30, 0.16);
+      color: #fbbf24;
+    }
+    .manual-note {
+      background: var(--surface-soft);
+      border-left: 4px solid var(--purple);
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+    .btn-primary {
+      width: 100%;
+      background: linear-gradient(135deg, var(--purple-dark), var(--purple));
+      color: #fff;
+      border: none;
+      border-radius: 13px;
+      padding: 13px 16px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      margin-top: 12px;
+      box-shadow: 0 6px 18px rgba(139, 92, 246, 0.3);
+    }
+    .btn-wa {
+      width: 100%;
+      background: var(--wa);
+      color: #fff;
+      border: none;
+      border-radius: 13px;
+      padding: 14px 16px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      margin-top: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+    }
+    .error-msg {
+      color: #f87171;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-top: 8px;
+      display: none;
+    }
+    .receipt-box {
+      display: none;
+      margin-top: 14px;
+      background: rgba(22, 163, 74, 0.14);
+      border: 1.5px solid #22c55e;
+      border-radius: 14px;
+      padding: 14px;
+    }
+    .receipt-box h4 {
+      color: #4ade80;
+      font-size: 15px;
+      margin-bottom: 6px;
+    }
+    .receipt-box pre {
+      white-space: pre-wrap;
+      font-family: inherit;
+      font-size: 12.5px;
+      color: #dcfce7;
+      background: var(--bg);
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid rgba(34, 197, 94, 0.35);
+    }
+    /* History */
+    .history-item {
+      border: 1px solid var(--purple-border);
+      border-radius: 12px;
+      padding: 11px 12px;
+      margin-top: 9px;
+      background: var(--bg);
+      font-size: 12.5px;
+    }
+    .history-top {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 800;
+      color: var(--purple-light);
+      margin-bottom: 4px;
+    }
+    /* Floating WhatsApp */
+    .float-wa {
+      position: fixed;
+      right: 16px;
+      bottom: 18px;
+      z-index: 50;
+      background: var(--wa);
+      color: #fff;
+      border-radius: 999px;
+      padding: 12px 16px;
+      font-size: 13px;
+      font-weight: 800;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 10px 25px rgba(22, 163, 74, 0.4);
+    }
+    .toast {
+      position: fixed;
+      bottom: 76px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #2e1065;
+      color: #fff;
+      border: 1px solid var(--purple);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+      z-index: 60;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">B</div>
+      <div>
+        <h1>BAPPY FREE FIRE TOP UP</h1>
+        <span>Bangladesh Instant UID Store</span>
+      </div>
+    </div>
+    <button class="nav-btn" onclick="document.getElementById('checkout-section').scrollIntoView({behavior:'smooth'})">Checkout</button>
+  </header>
+
+  <main class="container">
+    <!-- 1. Hero Header -->
+    <section class="hero">
+      <div class="pill">⚡ Manual TrxID Verified • Fast Delivery</div>
+      <h2>BAPPY FREE FIRE TOP UP</h2>
+      <p>Safe, fast, and reliable Bangladesh Free Fire Diamond, Membership, Level Up Pass, Likes, and Special Airdrop top-ups directly via UID.</p>
+
+      <div class="guide-box">
+        <h3>⚡ দ্রুত অর্ডার গাইড (বাংলায়)</h3>
+        <ol>
+          <li>আপনার Free Fire UID ও Server নির্বাচন করুন।</li>
+          <li>থিম কার্ডে ক্লিক করে টপ-আপ লিস্ট থেকে প্যাক ও Order বাটন চাপুন।</li>
+          <li>নিচের bKash বা Nagad নম্বরে Send Money করে TrxID কপি করুন।</li>
+          <li>ফর্ম পূরণ করে Confirm Order দিন এবং Send Order to WhatsApp চাপুন।</li>
+        </ol>
+      </div>
+
+      <div class="pay-cards">
+        <div class="pay-card">
+          <div>
+            <div class="pay-tag bkash">bKash (Send Money)</div>
+            <div class="pay-label">Official bKash Number</div>
+            <div class="pay-num" id="num-bkash">01600795946</div>
+          </div>
+          <button type="button" class="copy-btn" onclick="copyText('01600795946', 'bKash number copied!')">Copy</button>
+        </div>
+        <div class="pay-card">
+          <div>
+            <div class="pay-tag nagad">Nagad (Send Money)</div>
+            <div class="pay-label">Official Nagad Number</div>
+            <div class="pay-num" id="num-nagad">01898513437</div>
+          </div>
+          <button type="button" class="copy-btn" onclick="copyText('01898513437', 'Nagad number copied!')">Copy</button>
+        </div>
+      </div>
+
+      <div class="support-strip">
+        <span>Support WhatsApp: 01898513437</span>
+        <button type="button" class="copy-btn" onclick="copyText('01898513437', 'Support WhatsApp copied!')">Copy</button>
+      </div>
+    </section>
+
+    <!-- 2. Player ID & Server Check -->
+    <section class="card">
+      <span class="step-badge">Step 1</span>
+      <h3 class="sec-title">Player ID &amp; Server Check</h3>
+      <p class="sec-sub">Enter your numeric Free Fire UID and confirm your server region.</p>
+      <div class="form-grid">
+        <div>
+          <label for="uid-input">Free Fire UID (Numeric Only)</label>
+          <input id="uid-input" type="text" inputmode="numeric" pattern="[0-9]*" placeholder="e.g. 1234567890" oninput="validateUid()" />
+        </div>
+        <div>
+          <label for="server-select">Server Region</label>
+          <select id="server-select" onchange="updateSummary()">
+            <option value="BD (Bangladesh)" selected>BD (Bangladesh)</option>
+            <option value="IND (India)">IND (India)</option>
+            <option value="SG (Singapore)">SG (Singapore)</option>
+            <option value="Global">Global</option>
+          </select>
+        </div>
+      </div>
+      <div id="uid-status" class="uid-status">● Awaiting valid numeric UID (6–13 digits)</div>
+    </section>
+
+    <!-- 3. Structured Package Catalog -->
+    <section class="card">
+      <span class="step-badge">Step 2</span>
+      <h3 class="sec-title">Select Top-Up Package</h3>
+      <p class="sec-sub">থিম কার্ডে ক্লিক করলে টপ-আপ লিস্ট, দাম এবং Order বাটন আসবে।</p>
+
+      <div id="theme-banner-strip" class="theme-strip-wrap"></div>
+      <div id="catalog-container"></div>
+    </section>
+
+    <!-- Social Media Boost Section (Separated below Top-Up Catalog) -->
+    <section class="card" id="social-boost-section">
+      <span class="step-badge">Step 2B • Social Boost</span>
+      <h3 class="sec-title">Social Media Followers, React &amp; Views</h3>
+      <p class="sec-sub">TikTok ও Facebook বুস্ট প্যাকগুলো টপ-আপ সেকশন থেকে আলাদা রাখা হয়েছে — থিম কার্ডে ক্লিক করলে লিস্ট আসবে।</p>
+
+      <div id="social-theme-strip" class="theme-strip-wrap"></div>
+      <div id="social-catalog-container"></div>
+    </section>
+
+    <!-- Top-Up List Modal -->
+    <div id="topup-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" onclick="handleModalBackdropClick(event)">
+      <div class="modal-panel">
+        <div class="modal-head">
+          <div>
+            <h4 id="modal-title">Package Top-Up List</h4>
+            <span id="modal-subtitle">Select price &amp; tap Order</span>
+          </div>
+          <button type="button" class="modal-close" onclick="closeTopupModal()">✕ Close</button>
+        </div>
+        <div id="modal-list" class="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- 4 & 5. Payment, TrxID Verification & Order Completion -->
+    <section class="card" id="checkout-section">
+      <span class="step-badge">Step 3</span>
+      <h3 class="sec-title">Payment &amp; TrxID Verification</h3>
+      <p class="sec-sub">Send Money to our official bKash or Nagad number, then submit your Sender Number and TrxID.</p>
+
+      <div class="summary-box">
+        <div>
+          <div style="font-size:11px;color:var(--muted);font-weight:700;">SELECTED PACKAGE</div>
+          <div id="summary-pkg" style="font-size:14.5px;font-weight:800;">None selected</div>
+          <div id="summary-player" style="font-size:12px;color:var(--muted);">UID: Not entered • Server: BD (Bangladesh)</div>
+        </div>
+        <div style="text-align:right;">
+          <div style="font-size:11px;color:var(--muted);font-weight:700;">PAYABLE</div>
+          <div id="summary-price" style="font-size:20px;font-weight:900;color:var(--purple-light);">৳0</div>
+        </div>
+      </div>
+
+      <label>Choose Payment Method</label>
+      <div class="method-tabs">
+        <button type="button" id="btn-bkash" class="method-btn active-bkash" onclick="selectMethod('bKash')">bKash (01600795946)</button>
+        <button type="button" id="btn-nagad" class="method-btn" onclick="selectMethod('Nagad')">Nagad (01898513437)</button>
+      </div>
+
+      <div class="manual-note" id="manual-instruction">
+        <strong>bKash Manual Instruction:</strong> Open bKash App → Tap <strong>Send Money</strong> → Enter <strong>01600795946</strong> → Send exact payable amount → Copy the <strong>Transaction ID (TrxID)</strong> below.
+      </div>
+
+      <div class="form-grid">
+        <div>
+          <label for="sender-input">Sender Mobile Number</label>
+          <input id="sender-input" type="tel" inputmode="numeric" placeholder="01XXXXXXXXX" />
+        </div>
+        <div>
+          <label for="trx-input">Transaction ID (TrxID)</label>
+          <input id="trx-input" type="text" placeholder="e.g. BGH78K92LM" style="text-transform:uppercase;" />
+        </div>
+      </div>
+
+      <div id="form-error" class="error-msg"></div>
+
+      <button type="button" class="btn-primary" onclick="confirmOrder()">Confirm Order &amp; Save</button>
+
+      <div id="receipt-box" class="receipt-box">
+        <h4>✅ Order Saved! Ready for Direct WhatsApp Dispatch</h4>
+        <pre id="receipt-preview"></pre>
+        <a id="wa-dispatch-btn" class="btn-wa" href="#" target="_blank" rel="noopener">
+          📲 Send Order to WhatsApp (01898513437)
+        </a>
+      </div>
+    </section>
+
+    <!-- Local Order History -->
+    <section class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <div>
+          <h3 class="sec-title">Recent Local Orders</h3>
+          <p class="sec-sub" style="margin-bottom:0;">Saved on this device for quick re-dispatch.</p>
+        </div>
+        <button class="copy-btn" onclick="clearHistory()">Clear</button>
+      </div>
+      <div id="history-list"></div>
+    </section>
+  </main>
+
+  <!-- 6. Floating WhatsApp Support -->
+  <a class="float-wa" href="https://wa.me/8801898513437?text=Assalamu%20Alaikum%20BAPPY%20FREE%20FIRE%20TOP%20UP%2C%20I%20need%20support." target="_blank" rel="noopener">
+    💬 Support
+  </a>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    // Optional hosted poster URLs per theme; automatically falls back to rich SVG artwork
+    // if left empty or if an image fails to load offline/in Canvas.
+    const THEME_IMAGES = {
+      diamond: "",
+      weekly: "",
+      "weekly-lite": "",
+      monthly: "",
+      levelup: "",
+      likes: "",
+      airdrop: "",
+      indonesia: "",
+      pubg: "",
+      netflix: "",
+      youtube: "",
+      chatgpt: "",
+      canva: "",
+      capcut: "",
+      spotify: "",
+      tiktok: "",
+      "fb-react": "",
+      "fb-views": "",
+      "fb-followers": ""
+    };
+    const DIAMOND_BANNER_URL = "";
+    const WHATSAPP_NUMBER = "8801898513437";
+    const STORAGE_KEY = "bappy_ff_orders_v1";
+
+    const CATALOG = [
+      {
+        id: "cat-diamond",
+        category: "Diamond Top Up",
+        badge: "Direct UID Top-Up • +10% Updated",
+        theme: "diamond",
+        items: [
+          { id: "dia-25", name: "25 Diamonds", detail: "Instant UID", price: 24.2 },
+          { id: "dia-50", name: "50 Diamonds", detail: "Instant UID", price: 41.8 },
+          { id: "dia-100", name: "100 Diamonds", detail: "Instant UID", price: 83.6 },
+          { id: "dia-115", name: "115 Diamonds", detail: "Instant UID", price: 86.9 },
+          { id: "dia-240", name: "240 Diamonds", detail: "Instant UID", price: 173.8 },
+          { id: "dia-355", name: "355 Diamonds", detail: "Instant UID", price: 260.7 },
+          { id: "dia-480", name: "480 Diamonds", detail: "Instant UID", price: 347.6 },
+          { id: "dia-610", name: "610 Diamonds", detail: "Instant UID", price: 440 },
+          { id: "dia-725", name: "725 Diamonds", detail: "Instant UID", price: 526.9 },
+          { id: "dia-850", name: "850 Diamonds", detail: "Instant UID", price: 613.8 },
+          { id: "dia-965", name: "965 Diamonds", detail: "Instant UID", price: 700.7 },
+          { id: "dia-1090", name: "1,090 Diamonds", detail: "Instant UID", price: 787.6 },
+          { id: "dia-1240", name: "1,240 Diamonds", detail: "Instant UID", price: 880 },
+          { id: "dia-1480", name: "1,480 Diamonds", detail: "Instant UID", price: 1053.8 },
+          { id: "dia-1850", name: "1,850 Diamonds", detail: "Instant UID", price: 1320 },
+          { id: "dia-2530", name: "2,530 Diamonds", detail: "Instant UID", price: 1760 },
+          { id: "dia-3140", name: "3,140 Diamonds", detail: "Instant UID", price: 2200 },
+          { id: "dia-3770", name: "3,770 Diamonds", detail: "Instant UID", price: 2640 },
+          { id: "dia-5060", name: "5,060 Diamonds", detail: "Instant UID", price: 3520 },
+          { id: "dia-7590", name: "7,590 Diamonds", detail: "Instant UID", price: 5280 },
+          { id: "dia-10120", name: "10,120 Diamonds", detail: "Instant UID", price: 7040 },
+          { id: "dia-15180", name: "15,180 Diamonds", detail: "Instant UID", price: 10560 },
+          { id: "dia-20240", name: "20,240 Diamonds", detail: "Instant UID", price: 14080 },
+          { id: "dia-25300", name: "25,300 Diamonds", detail: "Instant UID", price: 17600 }
+        ]
+      },
+      {
+        id: "cat-weekly",
+        category: "Weekly Membership",
+        badge: "Daily Diamond Rewards • +15% Updated",
+        theme: "weekly",
+        items: [
+          { id: "wk-1", name: "1X Weekly", detail: "450 Diamonds • +15%", price: 181.7 },
+          { id: "wk-2", name: "2X Weekly", detail: "900 Diamonds • +15%", price: 363.4 },
+          { id: "wk-3", name: "3X Weekly", detail: "1,350 Diamonds • +15%", price: 545.1 },
+          { id: "wk-4", name: "4X Weekly", detail: "1,800 Diamonds • +15%", price: 726.8 },
+          { id: "wk-5", name: "5X Weekly", detail: "2,250 Diamonds • +15%", price: 908.5 },
+          { id: "wk-6", name: "6X Weekly", detail: "2,700 Diamonds • +15%", price: 1090.2 },
+          { id: "wk-7", name: "7X Weekly", detail: "3,150 Diamonds • +15%", price: 1271.9 },
+          { id: "wk-8", name: "8X Weekly", detail: "3,600 Diamonds • +15%", price: 1453.6 },
+          { id: "wk-9", name: "9X Weekly", detail: "4,050 Diamonds • +15%", price: 1635.3 },
+          { id: "wk-10", name: "10X Weekly", detail: "4,500 Diamonds • +15%", price: 1817 },
+          { id: "wk-11", name: "11X Weekly", detail: "4,950 Diamonds • +15%", price: 1998.7 },
+          { id: "wk-12", name: "12X Weekly", detail: "5,400 Diamonds • +15%", price: 2180.4 },
+          { id: "wk-13", name: "13X Weekly", detail: "5,850 Diamonds • +15%", price: 2362.1 },
+          { id: "wk-14", name: "14X Weekly", detail: "6,300 Diamonds • +15%", price: 2543.8 },
+          { id: "wk-15", name: "15X Weekly", detail: "6,750 Diamonds • +15%", price: 2725.5 },
+          { id: "wk-20", name: "20X Weekly", detail: "9,000 Diamonds • +15%", price: 3634 },
+          { id: "wk-25", name: "25X Weekly", detail: "11,250 Diamonds • +15%", price: 4542.5 },
+          { id: "wk-30", name: "30X Weekly", detail: "13,500 Diamonds • +15%", price: 5451 }
+        ]
+      },
+      {
+        id: "cat-weekly-lite",
+        category: "Weekly Lite Membership",
+        badge: "Instant + Daily (+10%)",
+        theme: "weekly-lite",
+        items: [
+          { id: "mem-wlite", name: "Weekly Lite Membership", detail: "Instant + Daily Diamonds (+10%)", price: 49.5 }
+        ]
+      },
+      {
+        id: "cat-monthly",
+        category: "Monthly Membership",
+        badge: "2,600 Total Diamonds • +12% Updated",
+        theme: "monthly",
+        items: [
+          { id: "mem-m-1", name: "1X Monthly", detail: "2,600 Total Diamonds • +12%", price: 884.8 },
+          { id: "mem-m-2", name: "2X Monthly", detail: "5,200 Total Diamonds • +12%", price: 1769.6 },
+          { id: "mem-m-3", name: "3X Monthly", detail: "7,800 Total Diamonds • +12%", price: 2654.4 },
+          { id: "mem-m-4", name: "4X Monthly", detail: "10,400 Total Diamonds • +12%", price: 3539.2 },
+          { id: "mem-m-5", name: "5X Monthly", detail: "13,000 Total Diamonds • +12%", price: 4424 },
+          { id: "mem-m-6", name: "6X Monthly", detail: "15,600 Total Diamonds • +12%", price: 5308.8 },
+          { id: "mem-m-7", name: "7X Monthly", detail: "18,200 Total Diamonds • +12%", price: 6193.6 },
+          { id: "mem-m-8", name: "8X Monthly", detail: "20,800 Total Diamonds • +12%", price: 7078.4 },
+          { id: "mem-m-9", name: "9X Monthly", detail: "23,400 Total Diamonds • +12%", price: 7963.2 },
+          { id: "mem-m-10", name: "10X Monthly", detail: "26,000 Total Diamonds • +12%", price: 8848 },
+          { id: "mem-m-11", name: "11X Monthly", detail: "28,600 Total Diamonds • +12%", price: 9732.8 },
+          { id: "mem-m-12", name: "12X Monthly", detail: "31,200 Total Diamonds • +12%", price: 10617.6 },
+          { id: "mem-wm", name: "Weekly + Monthly Combo", detail: "Combined Membership", price: 948 }
+        ]
+      },
+      {
+        id: "cat-levelup",
+        category: "Level Up Pass",
+        badge: "One-time per UID • +20% Updated",
+        theme: "levelup",
+        items: [
+          { id: "lup-6", name: "Level 6", detail: "Level Up Pass (+20%)", price: 45.6 },
+          { id: "lup-10", name: "Level 10", detail: "Level Up Pass (+20%)", price: 78 },
+          { id: "lup-15", name: "Level 15", detail: "Level Up Pass (+20%)", price: 78 },
+          { id: "lup-20", name: "Level 20", detail: "Level Up Pass (+20%)", price: 78 },
+          { id: "lup-25", name: "Level 25", detail: "Level Up Pass (+20%)", price: 78 },
+          { id: "lup-30", name: "Level 30", detail: "Level Up Pass (+20%)", price: 108 },
+          { id: "lup-full", name: "All Level (6-30)", detail: "Full Level Up Pass (+20%)", price: 462 }
+        ]
+      },
+      {
+        id: "cat-likes",
+        category: "Profile Likes",
+        badge: "1–30 Days • BD Server • +20%",
+        theme: "likes",
+        items: [
+          { id: "likes-200-1d", name: "200 like - 1day", detail: "Instant Profile Likes (+20%)", price: 18 },
+          { id: "likes-600-3d", name: "600 like - 3days", detail: "Daily Profile Likes (+20%)", price: 54 },
+          { id: "likes-1400-7d", name: "1400 like - 7days", detail: "Daily Profile Likes (+20%)", price: 126 },
+          { id: "likes-3000-15d", name: "3000 like - 15days", detail: "Daily Profile Likes (+20%)", price: 270 },
+          { id: "likes-6000-30d", name: "6000 like - 30days", detail: "Daily Profile Likes (+20%)", price: 540 }
+        ]
+      },
+      {
+        id: "cat-airdrop",
+        category: "Special Airdrop",
+        badge: "Offer Price",
+        theme: "airdrop",
+        items: [
+          { id: "air-90", name: "90tk Special Airdrop", detail: "BDT 90 In-Game Offer", price: 150 },
+          { id: "air-150", name: "150tk Special Airdrop", detail: "BDT 150 In-Game Offer", price: 200 },
+          { id: "air-250", name: "250tk Special Airdrop", detail: "BDT 250 In-Game Offer", price: 300 },
+          { id: "air-380", name: "380tk Special Airdrop", detail: "BDT 380 In-Game Offer", price: 420 }
+        ]
+      },
+      {
+        id: "cat-indonesia",
+        category: "Indonesia Diamond Top Up",
+        badge: "ID Server • Diamonds, BP & Level Up",
+        theme: "indonesia",
+        items: [
+          { id: "id-dia-5", name: "5 Diamonds", detail: "ID Server Top-Up", price: 10 },
+          { id: "id-dia-10", name: "10 Diamonds", detail: "ID Server Top-Up", price: 15 },
+          { id: "id-dia-20", name: "20 Diamonds", detail: "ID Server Top-Up", price: 30 },
+          { id: "id-dia-50", name: "50 Diamonds", detail: "ID Server Top-Up", price: 55 },
+          { id: "id-dia-70", name: "70 Diamonds", detail: "ID Server Top-Up", price: 75 },
+          { id: "id-dia-100", name: "100 Diamonds", detail: "ID Server Top-Up", price: 105 },
+          { id: "id-dia-140", name: "140 Diamonds", detail: "ID Server Top-Up", price: 145 },
+          { id: "id-dia-200", name: "200 Diamonds", detail: "ID Server Top-Up", price: 210 },
+          { id: "id-dia-280", name: "280 Diamonds", detail: "ID Server Top-Up", price: 290 },
+          { id: "id-dia-355", name: "355 Diamonds", detail: "ID Server Top-Up", price: 360 },
+          { id: "id-dia-500", name: "500 Diamonds", detail: "ID Server Top-Up", price: 510 },
+          { id: "id-dia-720", name: "720 Diamonds", detail: "ID Server Top-Up", price: 720 },
+          { id: "id-dia-1000", name: "1000 Diamonds", detail: "ID Server Top-Up", price: 1000 },
+          { id: "id-dia-1440", name: "1440 Diamonds", detail: "ID Server Top-Up", price: 1440 },
+          { id: "id-dia-2160", name: "2160 Diamonds", detail: "ID Server Top-Up", price: 2160 },
+          { id: "id-dia-2880", name: "2880 Diamonds", detail: "ID Server Top-Up", price: 2880 },
+          { id: "id-dia-3600", name: "3600 Diamonds", detail: "ID Server Top-Up", price: 3600 },
+          { id: "id-dia-7290", name: "7290 Diamonds", detail: "ID Server Top-Up", price: 7200 },
+          { id: "id-bp", name: "BP Card", detail: "Booyah Pass • ID Server", price: 330 },
+          { id: "id-weekly", name: "Weekly", detail: "Weekly Membership • ID Server", price: 220 },
+          { id: "id-monthly", name: "Monthly", detail: "Monthly Membership • ID Server", price: 650 },
+          { id: "id-lup-6", name: "Level UP ( LV-6)", detail: "Level Up Pass • ID Server", price: 40 },
+          { id: "id-lup-10", name: "Level UP ( LV-10)", detail: "Level Up Pass • ID Server", price: 65 },
+          { id: "id-lup-15", name: "Level UP ( LV-15)", detail: "Level Up Pass • ID Server", price: 65 },
+          { id: "id-lup-20", name: "Level UP ( LV-20)", detail: "Level Up Pass • ID Server", price: 65 },
+          { id: "id-lup-25", name: "Level UP ( LV-25)", detail: "Level Up Pass • ID Server", price: 65 },
+          { id: "id-lup-30", name: "Level UP ( LV-30)", detail: "Level Up Pass • ID Server", price: 105 },
+          { id: "id-lup-all", name: "Level UP (All LV.)", detail: "Full Level Up Pass • ID Server", price: 445 }
+        ]
+      },
+      {
+        id: "cat-pubg",
+        category: "PUBG Mobile UC Top Up",
+        badge: "ID Top-Up • UC, Prime & Packs",
+        theme: "pubg",
+        items: [
+          { id: "pubg-60", name: "60 UC", detail: "PUBG Mobile UC", price: 128 },
+          { id: "pubg-120", name: "120 UC", detail: "PUBG Mobile UC", price: 255 },
+          { id: "pubg-180", name: "180 UC", detail: "PUBG Mobile UC", price: 383 },
+          { id: "pubg-240", name: "240 UC", detail: "PUBG Mobile UC", price: 480 },
+          { id: "pubg-325", name: "325 UC", detail: "PUBG Mobile UC", price: 649 },
+          { id: "pubg-385", name: "385 UC", detail: "PUBG Mobile UC", price: 775 },
+          { id: "pubg-660", name: "660 UC", detail: "PUBG Mobile UC", price: 1299 },
+          { id: "pubg-985", name: "985 UC", detail: "PUBG Mobile UC", price: 1945 },
+          { id: "pubg-1800", name: "1800 UC", detail: "PUBG Mobile UC", price: 3244 },
+          { id: "pubg-2460", name: "2460 UC", detail: "PUBG Mobile UC", price: 4540 },
+          { id: "pubg-3850", name: "3850 UC", detail: "PUBG Mobile UC", price: 6488 },
+          { id: "pubg-8100", name: "8100 UC", detail: "PUBG Mobile UC", price: 12978 },
+          { id: "pubg-16200", name: "16200 UC", detail: "PUBG Mobile UC", price: 25955 },
+          { id: "pubg-24300", name: "24300 UC", detail: "PUBG Mobile UC", price: 38932 },
+          { id: "pubg-prime-1", name: "Prime (1 Month)", detail: "PUBG Subscription", price: 124 },
+          { id: "pubg-prime-3", name: "Prime (3 Month)", detail: "PUBG Subscription", price: 370 },
+          { id: "pubg-prime-6", name: "Prime (6 Month)", detail: "PUBG Subscription", price: 740 },
+          { id: "pubg-prime-12", name: "Prime (12 Month)", detail: "PUBG Subscription", price: 1480 },
+          { id: "pubg-primep-1", name: "Prime Plus (1 Month)", detail: "PUBG Subscription", price: 1233 },
+          { id: "pubg-primep-3", name: "Prime Plus (3 Month)", detail: "PUBG Subscription", price: 3699 },
+          { id: "pubg-primep-6", name: "Prime Plus (6 Month)", detail: "PUBG Subscription", price: 7397 },
+          { id: "pubg-primep-12", name: "Prime Plus (12 Month)", detail: "PUBG Subscription", price: 14792 },
+          { id: "pubg-wk-1", name: "Weekly Deal Pack 1", detail: "Weekly Deal", price: 124 },
+          { id: "pubg-wk-2", name: "Weekly Deal Pack 2", detail: "Weekly Deal", price: 372 },
+          { id: "pubg-ep-50", name: "Elite Pass (LV 1-50)", detail: "Royale / Elite Pass", price: 743 },
+          { id: "pubg-ep-100", name: "Elite Pass (LV 1-100)", detail: "Royale / Elite Pass", price: 1486 },
+          { id: "pubg-epp-100", name: "Elite Pass Plus (LV 1-100)", detail: "Royale / Elite Pass Plus", price: 3715 },
+          { id: "pubg-mat", name: "Upgradeable Firearm Materials", detail: "Weapon Upgrade Pack", price: 370 },
+          { id: "pubg-wme", name: "Weekly Mythic Emblem Value", detail: "Mythic Emblem Pack", price: 372 },
+          { id: "pubg-mep", name: "Mythic Emblem Pack", detail: "Mythic Emblem Pack", price: 617 },
+          { id: "pubg-first", name: "First Puchase Pack", detail: "First Purchase Offer", price: 124 }
+        ]
+      },
+      {
+        id: "cat-netflix",
+        category: "Netflix Subscription",
+        badge: "OTT • 4K UHD • +10%",
+        theme: "netflix",
+        items: [
+          { id: "nf-prem-1m", name: "Netflix Premium (1 Month)", detail: "Shared Profile • 4K UHD", price: 299 },
+          { id: "nf-tv-1m", name: "Netflix TV Premium (1 Month)", detail: "Smart TV Access", price: 399 },
+          { id: "nf-full-1m", name: "Netflix Full Account-5 profile (1 month)", detail: "Private Full Account", price: 1299 }
+        ]
+      },
+      {
+        id: "cat-youtube",
+        category: "YouTube Premium",
+        badge: "Ad-Free • Background Play • +10%",
+        theme: "youtube",
+        items: [
+          { id: "yt-lite-1m", name: "YT Premium Lite (1 Month)", detail: "Ad-Free Video Access", price: 99 },
+          { id: "yt-lite-3m", name: "YT Premium Lite (3 Months)", detail: "Ad-Free Video Access", price: 450 }
+        ]
+      },
+      {
+        id: "cat-chatgpt",
+        category: "ChatGPT AI Plans",
+        badge: "AI Subscription • +10%",
+        theme: "chatgpt",
+        items: [
+          { id: "gpt-go-1d", name: "ChatGPT Go 1 device (1 Month)", detail: "1 Device Access", price: 299 },
+          { id: "gpt-plus-1d", name: "Chatgpt Plus 1 device (1 Month)", detail: "1 Device Access", price: 499 },
+          { id: "gpt-go-full", name: "Chatgpt Go Full Account (1 months)", detail: "Full Account", price: 650 },
+          { id: "gpt-plus-full", name: "ChatGpt Plus Full Account (1 months)", detail: "Full Account", price: 1950 }
+        ]
+      },
+      {
+        id: "cat-canva",
+        category: "Canva Pro",
+        badge: "Design Suite • +10%",
+        theme: "canva",
+        items: [
+          { id: "canva-1y", name: "Canva Pro (1 Year)", detail: "Pro Team Invite", price: 90 },
+          { id: "canva-2y", name: "Canva Pro (2 Year)", detail: "Pro Team Invite", price: 170 },
+          { id: "canva-3y", name: "Canva Pro (3 Year)", detail: "Pro Team Invite", price: 250 }
+        ]
+      },
+      {
+        id: "cat-capcut",
+        category: "CapCut Pro",
+        badge: "Video Editor Pro • +10%",
+        theme: "capcut",
+        items: [
+          { id: "cap-1d-1m", name: "CapCut Pro 1 device (1 month)", detail: "1 Device Pro", price: 399 },
+          { id: "cap-full-1m", name: "Capcut Pro 2/3 Device Full (1 month)", detail: "2/3 Devices Full", price: 650 },
+          { id: "cap-full-6m", name: "Capcut Pro 2/3 Device (6 months)", detail: "2/3 Devices Pro", price: 1799 }
+        ]
+      },
+      {
+        id: "cat-spotify",
+        category: "Spotify Premium",
+        badge: "Music Streaming • +10%",
+        theme: "spotify",
+        items: [
+          { id: "sp-1m", name: "Spotify Premium (1 months)", detail: "Ad-Free Music", price: 170 },
+          { id: "sp-3m", name: "Spotify Premium (3 months)", detail: "Ad-Free Music", price: 299 },
+          { id: "sp-6m", name: "Spotify Premium (6 Months)", detail: "Ad-Free Music", price: 699 },
+          { id: "sp-12m", name: "Spotify Premium (12 Months)", detail: "Custom Quote on WhatsApp", price: 0 }
+        ]
+      },
+      {
+        id: "cat-tiktok-followers",
+        category: "TikTok Followers",
+        badge: "HQ • 10K/D • +10% Quote",
+        theme: "tiktok",
+        items: [
+          { id: "tt-r30", name: "TikTok Followers · HQ · 10K/D · LD · R30", detail: "30 Days Refill", price: 120 },
+          { id: "tt-r90", name: "TikTok Followers · HQ · 10K/D · LD · R90", detail: "90 Days Refill", price: 240 },
+          { id: "tt-r365", name: "TikTok Followers · HQ · 10K/D · LD · R365", detail: "365 Days Refill", price: 420 },
+          { id: "tt-rinf", name: "TikTok Followers · HQ · 10K/D · LD · R∞", detail: "Lifetime Refill", price: 690 }
+        ]
+      },
+      {
+        id: "cat-fb-react",
+        category: "Facebook Post & Live React",
+        badge: "HQ & VN Page Data • +10%",
+        theme: "fb-react",
+        items: [
+          { id: "fb-live-like", name: "Facebook Livestream React · Like👍 · HQ · 10K/D · NR", detail: "Livestream Boost", price: 80 },
+          { id: "fb-live-love", name: "Facebook Livestream React · Love❤️ · HQ · 10K/D · NR", detail: "Livestream Boost", price: 80 },
+          { id: "fb-live-care", name: "Facebook Livestream React · Care🤗 · HQ · 10K/D · NR", detail: "Livestream Boost", price: 80 },
+          { id: "fb-live-haha", name: "Facebook Livestream React · Haha😆 · HQ · 10K/D · NR", detail: "Livestream Boost", price: 80 },
+          { id: "fb-live-wow", name: "Facebook Livestream React · Wow😯 · HQ · 10K/D · NR", detail: "Livestream Boost", price: 80 },
+          { id: "fb-live-sad", name: "Facebook Livestream React · Sad😥 · HQ · 10K/D · NR", detail: "Livestream Boost", price: 80 },
+          { id: "fb-live-angry", name: "Facebook Livestream React · Angry😡 · HQ · 10K/D · NR", detail: "Livestream Boost", price: 80 },
+          { id: "fb-post-mix2", name: "Facebook Post React · Mix 👍❤️ · Vietnam Page Data · 5K/D · ND · NR", detail: "Post React", price: 70 },
+          { id: "fb-post-mix3", name: "Facebook Post React · Mix 👍❤️🥰 · Vietnam Page Data · 5K/D · ND · NR", detail: "Post React", price: 75 },
+          { id: "fb-post-mix4", name: "Facebook Post React · Mix 👍❤️🥰😂 · Vietnam Page Data · 5K/D · ND · NR", detail: "Post React", price: 80 },
+          { id: "fb-post-mix5", name: "Facebook Post React · Mix 👍❤️🥰😂😮 · Vietnam Page Data · 5K/D · ND · NR", detail: "Post React", price: 85 },
+          { id: "fb-post-like", name: "Facebook Post React · Like 👍 · Vietnam Page Data · 5K/D · ND · NR", detail: "Post React", price: 70 },
+          { id: "fb-post-love", name: "Facebook Post React · Love ❤️ · Vietnam Page Data · 5K/D · ND · NR", detail: "Post React", price: 70 },
+          { id: "fb-post-wow", name: "Facebook Post React · Wow 😮 · Vietnam Page Data · 5K/D · ND · NR", detail: "Post React", price: 70 },
+          { id: "fb-post-care", name: "Facebook Post React · Care 🤗 · Vietnam Page Data · 5K/D · ND · NR", detail: "Post React", price: 70 },
+          { id: "fb-post-haha", name: "Facebook Post React · Haha 😂 · Vietnam Page Data · 5K/D · ND · NR", detail: "Post React", price: 70 },
+          { id: "fb-post-like-20k", name: "Facebook Post React · Like 👍 · Vietnam Page Data · 20K/D · ND · R30", detail: "30 Day Refill", price: 140 },
+          { id: "fb-post-love-20k", name: "Facebook Post React · Love ❤️ · Vietnam Page Data · 20K/D · ND · R30", detail: "30 Day Refill", price: 140 }
+        ]
+      },
+      {
+        id: "cat-fb-views",
+        category: "Facebook Reels & Video Views",
+        badge: "Non Drop • Refill • +10%",
+        theme: "fb-views",
+        items: [
+          { id: "fb-view-500k", name: "Facebook Reels/Video Views · Speed 500k Days · Non Drop · Lifetime Refill", detail: "Lifetime Refill", price: 110 },
+          { id: "fb-view-2m", name: "Facebook Reels/Video Views · Speed 2M Days · Non Drop · Lifetime Refill", detail: "Lifetime Refill", price: 220 },
+          { id: "fb-view-5m", name: "Facebook Reels/Video Views · Speed 5M Days · Non Drop · Lifetime Refill · Ultra Fast🔥", detail: "Ultra Fast", price: 390 }
+        ]
+      },
+      {
+        id: "cat-fb-followers",
+        category: "Facebook Page & Profile Followers",
+        badge: "VN Data • Page+Profile • +10%",
+        theme: "fb-followers",
+        items: [
+          { id: "fb-fl-rand", name: "Facebook Followers · Vn Random Page Data · Page+Profile I Speed 10-20k Day · Non Drop · 30 Day Refill", detail: "30 Day Refill", price: 260 },
+          { id: "fb-fl-bot-nr", name: "Facebook Followers · Vn Bot · Page+Profile I Speed 10-50k Day · Non Drop · No Refill", detail: "No Refill", price: 150 },
+          { id: "fb-fl-bot-r30", name: "Facebook Followers · Vn Bot · Page+Profile I Speed 10-50k Day · Non Drop · 30 Day Refill", detail: "30 Day Refill", price: 230 }
+        ]
+      }
+    ];
+
+    // Apply +10% markup across all catalog items once at runtime
+    CATALOG.forEach(cat => {
+      cat.items = cat.items.map(item => ({
+        ...item,
+        price: Number((item.price * 1.1).toFixed(2))
+      }));
+    });
+
+    let selectedPkg = null;
+    let selectedMethod = "bKash";
+    let activeModalCatId = null;
+
+    function formatPrice(val) {
+      return Number.isInteger(val) ? val.toLocaleString("en-US") : val.toFixed(2).replace(/\.00$/, "");
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      if (!t) return;
+      t.textContent = msg;
+      t.classList.add("show");
+      setTimeout(() => t.classList.remove("show"), 2200);
+    }
+
+    function copyText(text, msg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => fallbackCopy(text, msg));
+      } else {
+        fallbackCopy(text, msg);
+      }
+    }
+
+    function fallbackCopy(text, msg) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(ta);
+      showToast(msg);
+    }
+
+    function renderThemeArtwork(theme, title) {
+      const key = String(theme || "diamond");
+      const customUrl = THEME_IMAGES[key] || (key === "diamond" ? DIAMOND_BANNER_URL : "");
+      if (customUrl) {
+        return `<img src="${customUrl}" alt="${title}" loading="lazy" onerror="this.onerror=null;this.replaceWith(createFallbackSvg('${key.replace(/'/g, '')}'));" />`;
+      }
+
+      const artMap = {
+        diamond: `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <defs>
+              <linearGradient id="bg_dia" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#0f172a"/>
+                <stop offset="50%" stop-color="#1d4ed8"/>
+                <stop offset="100%" stop-color="#0284c7"/>
+              </linearGradient>
+              <linearGradient id="gem_dia" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#e0f2fe"/>
+                <stop offset="45%" stop-color="#38bdf8"/>
+                <stop offset="100%" stop-color="#1e3a8a"/>
+              </linearGradient>
+              <linearGradient id="gold_dia" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#fef08a"/>
+                <stop offset="100%" stop-color="#d97706"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#bg_dia)"/>
+            <circle cx="200" cy="158" r="132" fill="#38bdf8" opacity="0.24"/>
+            <text x="200" y="54" text-anchor="middle" fill="#ffffff" font-family="system-ui,sans-serif" font-weight="900" font-size="30" letter-spacing="3" font-style="italic">FREE FIRE</text>
+            <polygon points="200,72 292,145 200,268 108,145" fill="url(#gem_dia)" stroke="#bae6fd" stroke-width="5"/>
+            <polygon points="200,72 246,145 154,145" fill="#ffffff" opacity="0.55"/>
+            <rect x="116" y="226" width="168" height="68" rx="12" fill="#0f172a" stroke="#60a5fa" stroke-width="3.5"/>
+            <polygon points="200,242 224,260 200,278 176,260" fill="#38bdf8"/>
+            <rect x="24" y="302" width="352" height="78" rx="14" fill="rgba(10,12,24,0.86)" stroke="url(#gold_dia)" stroke-width="3"/>
+            <text x="200" y="340" text-anchor="middle" fill="url(#gold_dia)" font-family="system-ui,sans-serif" font-weight="900" font-size="32" letter-spacing="2">DIAMOND</text>
+            <text x="200" y="369" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-weight="900" font-size="25" letter-spacing="3">TOP UP</text>
+          </svg>`,
+        levelup: `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <defs>
+              <linearGradient id="bg_lup" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#1e1b4b"/>
+                <stop offset="55%" stop-color="#581c87"/>
+                <stop offset="100%" stop-color="#09090b"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#bg_lup)"/>
+            <text x="200" y="64" text-anchor="middle" fill="#ffffff" font-family="system-ui,sans-serif" font-weight="900" font-size="34" font-style="italic">LEVEL UP <tspan fill="#facc15">PASS</tspan></text>
+            <polygon points="200,82 218,98 200,114 182,98" fill="#38bdf8" stroke="#e0f2fe" stroke-width="2"/>
+            <rect x="24" y="128" width="352" height="64" rx="10" fill="rgba(15,10,35,0.82)" stroke="#a855f7" stroke-width="3"/>
+            <text x="112" y="156" text-anchor="middle" fill="#facc15" font-weight="900" font-size="20">LV. 6</text>
+            <text x="112" y="180" text-anchor="middle" fill="#e9d5ff" font-weight="800" font-size="14">120 DIA</text>
+            <line x1="200" y1="138" x2="200" y2="182" stroke="#c084fc" stroke-width="2.5"/>
+            <text x="288" y="156" text-anchor="middle" fill="#facc15" font-weight="900" font-size="20">LV. 10</text>
+            <text x="288" y="180" text-anchor="middle" fill="#e9d5ff" font-weight="800" font-size="14">200 DIA</text>
+            <rect x="24" y="204" width="352" height="64" rx="10" fill="rgba(15,10,35,0.82)" stroke="#a855f7" stroke-width="3"/>
+            <text x="112" y="232" text-anchor="middle" fill="#facc15" font-weight="900" font-size="20">LV. 15</text>
+            <text x="288" y="232" text-anchor="middle" fill="#facc15" font-weight="900" font-size="20">LV. 20</text>
+            <text x="200" y="258" text-anchor="middle" fill="#e9d5ff" font-weight="800" font-size="14">200 DIAMONDS EACH</text>
+            <rect x="24" y="280" width="352" height="64" rx="10" fill="rgba(15,10,35,0.82)" stroke="#a855f7" stroke-width="3"/>
+            <text x="112" y="308" text-anchor="middle" fill="#facc15" font-weight="900" font-size="20">LV. 25</text>
+            <text x="288" y="308" text-anchor="middle" fill="#facc15" font-weight="900" font-size="20">LV. 30</text>
+            <text x="200" y="334" text-anchor="middle" fill="#e9d5ff" font-weight="800" font-size="14">200 / 350 DIAMONDS</text>
+            <text x="200" y="380" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="22" letter-spacing="3">FREE FIRE</text>
+          </svg>`,
+        weekly: `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <defs>
+              <linearGradient id="bg_wk" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#3b0764"/>
+                <stop offset="55%" stop-color="#7e22ce"/>
+                <stop offset="100%" stop-color="#0f172a"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#bg_wk)"/>
+            <text x="200" y="56" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="34" font-style="italic">WEEKLY</text>
+            <text x="200" y="94" text-anchor="middle" fill="#facc15" font-weight="900" font-size="34" font-style="italic">MEMBERSHIP</text>
+            <rect x="64" y="118" width="206" height="142" rx="16" fill="#7e22ce" stroke="#e879f9" stroke-width="4"/>
+            <text x="167" y="218" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="78">W</text>
+            <rect x="164" y="198" width="184" height="114" rx="14" fill="#1e1b4b" stroke="#facc15" stroke-width="4"/>
+            <polygon points="256,222 292,255 256,288 220,255" fill="#38bdf8" stroke="#e0f2fe" stroke-width="3"/>
+            <text x="200" y="368" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="28" letter-spacing="3">FREE FIRE</text>
+          </svg>`,
+        "weekly-lite": `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <defs>
+              <linearGradient id="bg_wkl" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#1e1b4b"/>
+                <stop offset="55%" stop-color="#2563eb"/>
+                <stop offset="100%" stop-color="#4c1d95"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#bg_wkl)"/>
+            <text x="200" y="56" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="32" font-style="italic">WEEKLY LITE</text>
+            <text x="200" y="94" text-anchor="middle" fill="#facc15" font-weight="900" font-size="32" font-style="italic">MEMBERSHIP</text>
+            <rect x="64" y="118" width="206" height="142" rx="16" fill="#1d4ed8" stroke="#93c5fd" stroke-width="4"/>
+            <text x="167" y="214" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="72">W</text>
+            <text x="167" y="246" text-anchor="middle" fill="#fde047" font-weight="900" font-size="22">LITE</text>
+            <rect x="164" y="198" width="184" height="114" rx="14" fill="#1e1b4b" stroke="#facc15" stroke-width="4"/>
+            <polygon points="256,222 292,255 256,288 220,255" fill="#38bdf8" stroke="#e0f2fe" stroke-width="3"/>
+            <text x="200" y="368" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="28" letter-spacing="3">FREE FIRE</text>
+          </svg>`,
+        monthly: `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <defs>
+              <linearGradient id="bg_mo" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#1e1b4b"/>
+                <stop offset="55%" stop-color="#78350f"/>
+                <stop offset="100%" stop-color="#0f172a"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#bg_mo)"/>
+            <text x="200" y="56" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="34" font-style="italic">MONTHLY</text>
+            <text x="200" y="94" text-anchor="middle" fill="#facc15" font-weight="900" font-size="34" font-style="italic">MEMBERSHIP</text>
+            <rect x="64" y="118" width="206" height="142" rx="16" fill="#d97706" stroke="#fde047" stroke-width="4"/>
+            <text x="167" y="218" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="78">M</text>
+            <rect x="164" y="198" width="184" height="114" rx="14" fill="#1e1b4b" stroke="#facc15" stroke-width="4"/>
+            <polygon points="256,222 292,255 256,288 220,255" fill="#38bdf8" stroke="#e0f2fe" stroke-width="3"/>
+            <text x="200" y="368" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="28" letter-spacing="3">FREE FIRE</text>
+          </svg>`,
+        likes: `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <defs>
+              <linearGradient id="bg_lk" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f8fafc"/>
+                <stop offset="100%" stop-color="#cbd5e1"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#bg_lk)"/>
+            <text x="200" y="54" text-anchor="middle" fill="#0f172a" font-weight="900" font-size="34" font-style="italic">FREE FIRE</text>
+            <text x="200" y="88" text-anchor="middle" fill="#4f46e5" font-weight="900" font-size="26" letter-spacing="3">LIKES</text>
+            <text x="118" y="146" text-anchor="middle" fill="#0f172a" font-weight="900" font-size="38">DAILY</text>
+            <text x="118" y="218" text-anchor="middle" fill="#7c3aed" font-weight="900" font-size="68">200</text>
+            <text x="118" y="266" text-anchor="middle" fill="#0f172a" font-weight="900" font-size="38">LIKES</text>
+            <rect x="232" y="114" width="136" height="156" rx="28" fill="#2563eb" stroke="#1d4ed8" stroke-width="4"/>
+            <path d="M262 184 L286 140 C292 130 308 134 306 148 L300 176 H342 C354 176 358 190 350 202 L334 246 C330 254 322 258 312 258 H262 Z" fill="#ffffff"/>
+            <rect x="34" y="294" width="332" height="52" rx="12" fill="#0f172a" stroke="#6366f1" stroke-width="3"/>
+            <text x="200" y="328" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="22">1 • 3 • 7 • 15 • 30 DAYS</text>
+            <text x="200" y="378" text-anchor="middle" fill="#1e1b4b" font-weight="900" font-size="22" letter-spacing="2">BD SERVER</text>
+          </svg>`,
+        airdrop: `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <defs>
+              <linearGradient id="bg_air" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#3b0764"/>
+                <stop offset="55%" stop-color="#581c87"/>
+                <stop offset="100%" stop-color="#1e1b4b"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#bg_air)"/>
+            <text x="200" y="68" text-anchor="middle" fill="#fde047" font-weight="900" font-size="38" font-style="italic">SPECIAL AIRDROP</text>
+            <line x1="200" y1="88" x2="200" y2="340" stroke="#fef08a" stroke-width="5"/>
+            <rect x="78" y="176" width="244" height="148" rx="18" fill="#18181b" stroke="#facc15" stroke-width="5"/>
+            <rect x="78" y="176" width="244" height="44" rx="12" fill="#facc15"/>
+            <polygon points="200,224 226,254 174,254" fill="#facc15"/>
+            <ellipse cx="200" cy="346" rx="128" ry="22" fill="none" stroke="#facc15" stroke-width="4"/>
+          </svg>`,
+        indonesia: `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <defs>
+              <linearGradient id="bg_id" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#dc2626"/>
+                <stop offset="52%" stop-color="#0f172a"/>
+                <stop offset="100%" stop-color="#1d4ed8"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#bg_id)"/>
+            <rect x="34" y="42" width="332" height="62" rx="10" fill="#dc2626" stroke="#ffffff" stroke-width="3"/>
+            <text x="200" y="84" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="34" font-style="italic">INDONESIA</text>
+            <rect x="24" y="114" width="352" height="86" rx="12" fill="#0284c7" stroke="#e0f2fe" stroke-width="3.5"/>
+            <text x="200" y="174" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="52" font-style="italic">DIAMOND</text>
+            <rect x="74" y="210" width="252" height="54" rx="10" fill="#0f172a" stroke="#60a5fa" stroke-width="3"/>
+            <text x="200" y="247" text-anchor="middle" fill="#e2e8f0" font-weight="900" font-size="34" font-style="italic">TOP UP</text>
+            <rect x="56" y="282" width="164" height="88" rx="12" fill="#18181b" stroke="#ef4444" stroke-width="3"/>
+            <polygon points="138,296 168,326 138,356 108,326" fill="#38bdf8"/>
+            <circle cx="304" cy="326" r="42" fill="#ef4444" stroke="#ffffff" stroke-width="3"/>
+            <text x="304" y="338" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="28">ID</text>
+          </svg>`,
+        pubg: `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <defs>
+              <linearGradient id="bg_pubg" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#0f172a"/>
+                <stop offset="55%" stop-color="#334155"/>
+                <stop offset="100%" stop-color="#78350f"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#bg_pubg)"/>
+            <circle cx="200" cy="126" r="64" fill="#1e293b" stroke="#facc15" stroke-width="4"/>
+            <path d="M148 118 Q200 76 252 118 L244 144 H156 Z" fill="#475569" stroke="#cbd5e1" stroke-width="3"/>
+            <rect x="54" y="186" width="292" height="84" rx="12" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
+            <text x="200" y="244" text-anchor="middle" fill="#0f172a" font-weight="900" font-size="56" letter-spacing="4">PUBG</text>
+            <rect x="128" y="256" width="144" height="34" rx="8" fill="#f59e0b"/>
+            <text x="200" y="281" text-anchor="middle" fill="#0f172a" font-weight="900" font-size="22">MOBILE</text>
+            <rect x="34" y="302" width="332" height="72" rx="12" fill="#09090b" stroke="#facc15" stroke-width="3"/>
+            <text x="200" y="352" text-anchor="middle" fill="#facc15" font-weight="900" font-size="44" font-style="italic">TOP UP • UC</text>
+          </svg>`,
+        netflix: `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <defs>
+              <radialGradient id="bg_nf" cx="50%" cy="45%" r="65%">
+                <stop offset="0%" stop-color="#6d28d9"/>
+                <stop offset="100%" stop-color="#140826"/>
+              </radialGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#bg_nf)"/>
+            <polygon points="200,44 222,74 256,56 244,94 156,94 144,56 178,74" fill="#ffffff"/>
+            <rect x="86" y="106" width="228" height="228" rx="34" fill="#ffffff"/>
+            <path d="M148 134 H182 L226 248 V134 H256 V278 H222 L178 164 V278 H148 Z" fill="#e50914"/>
+            <text x="200" y="308" text-anchor="middle" fill="#e50914" font-weight="900" font-size="28" letter-spacing="1">NETFLIX</text>
+            <rect x="116" y="318" width="168" height="36" rx="14" fill="#5b21b6"/>
+            <text x="200" y="343" text-anchor="middle" fill="#ffffff" font-weight="800" font-size="20">Premium</text>
+          </svg>`,
+        youtube: `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <rect width="400" height="400" fill="#f3f4f6"/>
+            <circle cx="200" cy="200" r="168" fill="#ffffff" stroke="#d1d5db" stroke-width="6"/>
+            <text x="200" y="96" text-anchor="middle" fill="#111827" font-weight="900" font-size="44">YouTube</text>
+            <text x="200" y="144" text-anchor="middle" fill="#111827" font-weight="800" font-size="38">Premium</text>
+            <rect x="92" y="176" width="216" height="148" rx="38" fill="#ef4444"/>
+            <polygon points="178,214 242,250 178,286" fill="#ffffff"/>
+          </svg>`,
+        chatgpt: `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <defs>
+              <radialGradient id="bg_gpt" cx="50%" cy="45%" r="65%">
+                <stop offset="0%" stop-color="#7c3aed"/>
+                <stop offset="100%" stop-color="#140826"/>
+              </radialGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#bg_gpt)"/>
+            <polygon points="200,40 222,72 258,54 246,94 154,94 142,54 178,72" fill="#ffffff"/>
+            <rect x="82" y="106" width="236" height="244" rx="34" fill="#ffffff"/>
+            <circle cx="200" cy="206" r="64" fill="none" stroke="#111827" stroke-width="14"/>
+            <circle cx="200" cy="206" r="26" fill="none" stroke="#111827" stroke-width="10"/>
+            <text x="200" y="318" text-anchor="middle" fill="#111827" font-weight="900" font-size="34">ChatGpt Plus</text>
+          </svg>`,
+        canva: `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <defs>
+              <linearGradient id="cv_grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#06b6d4"/>
+                <stop offset="60%" stop-color="#6366f1"/>
+                <stop offset="100%" stop-color="#9333ea"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="#1e0b36"/>
+            <polygon points="200,38 222,70 258,52 246,92 154,92 142,52 178,70" fill="#ffffff"/>
+            <rect x="84" y="106" width="232" height="244" rx="34" fill="#ffffff"/>
+            <circle cx="200" cy="224" r="96" fill="url(#cv_grad)"/>
+            <text x="200" y="242" text-anchor="middle" fill="#ffffff" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="56">Canva</text>
+            <rect x="218" y="268" width="98" height="54" rx="12" fill="#facc15" stroke="#111827" stroke-width="3"/>
+            <text x="267" y="305" text-anchor="middle" fill="#111827" font-weight="900" font-size="28">PRO</text>
+          </svg>`,
+        capcut: `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <rect width="400" height="400" fill="#2e1065"/>
+            <polygon points="200,38 222,70 258,52 246,92 154,92 142,52 178,70" fill="#ffffff"/>
+            <rect x="82" y="106" width="236" height="244" rx="34" fill="#ffffff"/>
+            <path d="M134 156 H228 L272 132 V162 L238 182 H152 V216 H238 L272 238 V268 L228 244 H134 Z" fill="#111827"/>
+            <text x="200" y="318" text-anchor="middle" fill="#111827" font-weight="900" font-size="30">CAPCUT PRO</text>
+          </svg>`,
+        spotify: `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <rect width="400" height="400" fill="#2e1065"/>
+            <polygon points="200,38 222,70 258,52 246,92 154,92 142,52 178,70" fill="#ffffff"/>
+            <rect x="84" y="106" width="232" height="244" rx="34" fill="#ffffff"/>
+            <circle cx="200" cy="196" r="62" fill="#22c55e"/>
+            <path d="M162 176 Q200 162 238 182" fill="none" stroke="#111827" stroke-width="11" stroke-linecap="round"/>
+            <path d="M168 200 Q200 190 232 206" fill="none" stroke="#111827" stroke-width="9" stroke-linecap="round"/>
+            <path d="M174 222 Q200 216 224 228" fill="none" stroke="#111827" stroke-width="8" stroke-linecap="round"/>
+            <text x="200" y="294" text-anchor="middle" fill="#111827" font-weight="900" font-size="36">Spotify</text>
+            <rect x="122" y="304" width="156" height="36" rx="14" fill="#6d28d9"/>
+            <text x="200" y="329" text-anchor="middle" fill="#ffffff" font-weight="800" font-size="22">Premium</text>
+          </svg>`,
+        tiktok: `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <rect width="400" height="400" fill="#2e1065"/>
+            <rect x="114" y="92" width="172" height="172" rx="32" fill="#111827" stroke="#f43f5e" stroke-width="6"/>
+            <path d="M214 128 C222 146 238 154 256 156 V182 C240 181 226 175 216 166 V214 C216 236 198 252 176 252 C154 252 138 236 138 214 C138 192 154 176 176 176 C181 176 186 177 190 179 V204 C186 202 181 200 176 200 C168 200 162 206 162 214 C162 222 168 228 176 228 C184 228 190 222 190 214 V128 Z" fill="#ffffff"/>
+            <text x="200" y="316" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="44">Tiktok</text>
+            <text x="200" y="362" text-anchor="middle" fill="#facc15" font-weight="900" font-size="42">Follower</text>
+          </svg>`,
+        "fb-react": `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <rect width="400" height="400" fill="#3b0764"/>
+            <rect x="106" y="76" width="188" height="188" rx="34" fill="#2563eb" stroke="#ffffff" stroke-width="7"/>
+            <text x="214" y="232" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="168">f</text>
+            <circle cx="84" cy="112" r="24" fill="#f97316"/><circle cx="316" cy="108" r="24" fill="#ef4444"/><circle cx="328" cy="196" r="24" fill="#facc15"/><circle cx="72" cy="224" r="24" fill="#facc15"/>
+            <text x="200" y="318" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="38">ফেসবুক পোস্ট</text>
+            <text x="200" y="366" text-anchor="middle" fill="#facc15" font-weight="900" font-size="44">রিয়েক্ট</text>
+          </svg>`,
+        "fb-views": `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <rect width="400" height="400" fill="#3b0764"/>
+            <rect x="106" y="76" width="188" height="188" rx="34" fill="#2563eb" stroke="#ffffff" stroke-width="7"/>
+            <text x="214" y="232" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="168">f</text>
+            <rect x="74" y="54" width="84" height="50" rx="14" fill="#ffffff"/>
+            <ellipse cx="116" cy="79" rx="22" ry="12" fill="#111827"/><circle cx="116" cy="79" r="6" fill="#ffffff"/>
+            <text x="200" y="318" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="36">ফেসবুক ভিডিও</text>
+            <text x="200" y="366" text-anchor="middle" fill="#facc15" font-weight="900" font-size="44">ভিউস</text>
+          </svg>`,
+        "fb-followers": `
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+            <rect width="400" height="400" fill="#3b0764"/>
+            <rect x="106" y="76" width="188" height="188" rx="34" fill="#2563eb" stroke="#ffffff" stroke-width="7"/>
+            <text x="214" y="232" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="168">f</text>
+            <circle cx="84" cy="236" r="24" fill="#ffffff"/><circle cx="322" cy="212" r="24" fill="#ffffff"/>
+            <text x="200" y="316" text-anchor="middle" fill="#ffffff" font-weight="900" font-size="36">ফেসবুক পেইজ</text>
+            <text x="200" y="364" text-anchor="middle" fill="#facc15" font-weight="900" font-size="40">লাইক/ফলো</text>
+          </svg>`
+      };
+
+      return artMap[key] || artMap.diamond;
+    }
+
+    function createFallbackSvg(key) {
+      const div = document.createElement("div");
+      div.innerHTML = renderThemeArtwork(key, key);
+      return div.firstElementChild;
+    }
+
+    function renderThemeStrip() {
+      const topupCats = CATALOG.filter(cat => cat.group !== "social");
+      const socialCats = CATALOG.filter(cat => cat.group === "social");
+
+      const strip = document.getElementById("theme-banner-strip");
+      if (strip) {
+        strip.innerHTML = `
+          <div class="theme-strip-label">
+            <span>🎮 Top-Up &amp; Subscription Themes (${topupCats.length})</span>
+            <span>Tap to Open List</span>
+          </div>
+          <div class="theme-strip">
+            ${topupCats.map(cat => `
+              <button type="button" class="theme-strip-btn" onclick="openTopupModal('${cat.id}')">
+                <div class="theme-strip-thumb">
+                  ${renderThemeArtwork(cat.theme, cat.category)}
+                </div>
+                <div class="theme-strip-caption">${cat.category}</div>
+              </button>
+            `).join("")}
+          </div>
+        `;
+      }
+
+      const socialStrip = document.getElementById("social-theme-strip");
+      if (socialStrip) {
+        socialStrip.innerHTML = `
+          <div class="theme-strip-label">
+            <span>📱 Social Media Boost Themes (${socialCats.length})</span>
+            <span>Tap to Open List</span>
+          </div>
+          <div class="theme-strip">
+            ${socialCats.map(cat => `
+              <button type="button" class="theme-strip-btn" onclick="openTopupModal('${cat.id}')">
+                <div class="theme-strip-thumb">
+                  ${renderThemeArtwork(cat.theme, cat.category)}
+                </div>
+                <div class="theme-strip-caption">${cat.category}</div>
+              </button>
+            `).join("")}
+          </div>
+        `;
+      }
+    }
+
+    function renderCatalog() {
+      // Tag social media categories so they render in their own separate section below
+      CATALOG.forEach(cat => {
+        if (["cat-tiktok-followers", "cat-fb-react", "cat-fb-views", "cat-fb-followers"].includes(cat.id)) {
+          cat.group = "social";
+        } else {
+          cat.group = "topup";
+        }
+      });
+
+      renderThemeStrip();
+
+      const topupCats = CATALOG.filter(cat => cat.group === "topup");
+      const socialCats = CATALOG.filter(cat => cat.group === "social");
+
+      const root = document.getElementById("catalog-container");
+      if (root) {
+        root.innerHTML = `
+          <div class="theme-grid">
+            ${topupCats.map(cat => `
+              <button type="button" class="theme-card" onclick="openTopupModal('${cat.id}')">
+                <div class="theme-art">
+                  ${renderThemeArtwork(cat.theme, cat.category)}
+                </div>
+                <div class="theme-meta">
+                  <div>
+                    <div class="theme-title">${cat.category}</div>
+                    <div class="theme-sub">${cat.badge}</div>
+                  </div>
+                  <div class="theme-cta">
+                    <span>${cat.items.length} Packages</span>
+                    <span>View List →</span>
+                  </div>
+                </div>
+              </button>
+            `).join("")}
+          </div>
+        `;
+      }
+
+      const socialRoot = document.getElementById("social-catalog-container");
+      if (socialRoot) {
+        socialRoot.innerHTML = `
+          <div class="theme-grid">
+            ${socialCats.map(cat => `
+              <button type="button" class="theme-card" onclick="openTopupModal('${cat.id}')">
+                <div class="theme-art">
+                  ${renderThemeArtwork(cat.theme, cat.category)}
+                </div>
+                <div class="theme-meta">
+                  <div>
+                    <div class="theme-title">${cat.category}</div>
+                    <div class="theme-sub">${cat.badge}</div>
+                  </div>
+                  <div class="theme-cta">
+                    <span>${cat.items.length} Packages</span>
+                    <span>View List →</span>
+                  </div>
+                </div>
+              </button>
+            `).join("")}
+          </div>
+        `;
+      }
+    }
+
+    function openTopupModal(catId) {
+      const cat = CATALOG.find(c => c.id === catId);
+      if (!cat) return;
+      activeModalCatId = catId;
+
+      const titleEl = document.getElementById("modal-title");
+      const subEl = document.getElementById("modal-subtitle");
+      const listEl = document.getElementById("modal-list");
+      const modalEl = document.getElementById("topup-modal");
+      if (!titleEl || !subEl || !listEl || !modalEl) return;
+
+      titleEl.textContent = cat.category;
+      subEl.textContent = `${cat.badge} • ${cat.items.length} Packages`;
+
+      listEl.innerHTML = cat.items.map(item => {
+        const isSelected = selectedPkg && selectedPkg.id === item.id;
+        const priceLabel = item.price > 0 ? `৳${formatPrice(item.price)}` : "Custom Quote";
+        return `
+          <div class="topup-row ${isSelected ? "selected" : ""}">
+            <div>
+              <div class="topup-name">${item.name}</div>
+              <div class="topup-detail">${item.detail}</div>
+            </div>
+            <div class="topup-right">
+              <div class="topup-price">${priceLabel}</div>
+              <button type="button" class="order-btn" onclick="orderPackage('${cat.id}', '${item.id}')">Order</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      modalEl.classList.add("open");
+    }
+
+    function closeTopupModal() {
+      activeModalCatId = null;
+      const modalEl = document.getElementById("topup-modal");
+      if (modalEl) modalEl.classList.remove("open");
+    }
+
+    function handleModalBackdropClick(event) {
+      if (event && event.target && event.target.id === "topup-modal") {
+        closeTopupModal();
+      }
+    }
+
+    function orderPackage(catId, itemId) {
+      const cat = CATALOG.find(c => c.id === catId);
+      const item = cat && cat.items.find(i => i.id === itemId);
+      if (!cat || !item) return;
+      selectedPkg = {
+        id: item.id,
+        category: cat.category,
+        name: item.name,
+        price: item.price
+      };
+      updateSummary();
+      closeTopupModal();
+      showToast(`${item.name} (৳${formatPrice(item.price)}) সিলেক্ট হয়েছে`);
+      const checkout = document.getElementById("checkout-section");
+      if (checkout) checkout.scrollIntoView({ behavior: "smooth" });
+    }
+
+    function validateUid() {
+      const input = document.getElementById("uid-input");
+      const status = document.getElementById("uid-status");
+      const cleaned = input.value.replace(/\D/g, "");
+      if (input.value !== cleaned) input.value = cleaned;
+
+      if (!cleaned) {
+        status.className = "uid-status";
+        status.textContent = "● Awaiting valid numeric UID (6–13 digits)";
+      } else if (cleaned.length < 6 || cleaned.length > 13) {
+        status.className = "uid-status invalid";
+        status.textContent = "✕ UID must be 6 to 13 digits";
+      } else {
+        status.className = "uid-status valid";
+        status.textContent = `✓ Valid UID format (${cleaned})`;
+      }
+      updateSummary();
+    }
+
+    function updateSummary() {
+      const uid = document.getElementById("uid-input").value.trim();
+      const server = document.getElementById("server-select").value;
+      document.getElementById("summary-pkg").textContent = selectedPkg
+        ? `${selectedPkg.category} — ${selectedPkg.name}`
+        : "None selected";
+      document.getElementById("summary-player").textContent =
+        `UID: ${uid || "Not entered"} • Server: ${server}`;
+      document.getElementById("summary-price").textContent = selectedPkg
+        ? `৳${formatPrice(selectedPkg.price)}`
+        : "৳0";
+    }
+
+    function selectMethod(method) {
+      selectedMethod = method;
+      const btnBkash = document.getElementById("btn-bkash");
+      const btnNagad = document.getElementById("btn-nagad");
+      const note = document.getElementById("manual-instruction");
+      if (method === "bKash") {
+        btnBkash.className = "method-btn active-bkash";
+        btnNagad.className = "method-btn";
+        note.innerHTML = '<strong>bKash Manual Instruction:</strong> Open bKash App → Tap <strong>Send Money</strong> → Enter <strong>01600795946</strong> → Send exact payable amount → Copy the <strong>Transaction ID (TrxID)</strong> below.';
+      } else {
+        btnNagad.className = "method-btn active-nagad";
+        btnBkash.className = "method-btn";
+        note.innerHTML = '<strong>Nagad Manual Instruction:</strong> Open Nagad App → Tap <strong>Send Money</strong> → Enter <strong>01898513437</strong> → Send exact payable amount → Copy the <strong>Transaction ID (TrxID)</strong> below.';
+      }
+    }
+
+    function confirmOrder() {
+      const errEl = document.getElementById("form-error");
+      errEl.style.display = "none";
+
+      const uid = document.getElementById("uid-input").value.trim();
+      const server = document.getElementById("server-select").value;
+      const sender = document.getElementById("sender-input").value.replace(/\D/g, "");
+      const trx = document.getElementById("trx-input").value.trim().toUpperCase();
+
+      if (!/^\d{6,13}$/.test(uid)) {
+        errEl.textContent = "দয়া করে ৬–১৩ সংখ্যার সঠিক Free Fire UID দিন।";
+        errEl.style.display = "block";
+        return;
+      }
+      if (!selectedPkg) {
+        errEl.textContent = "দয়া করে আগে একটি টপ-আপ প্যাক সিলেক্ট করুন।";
+        errEl.style.display = "block";
+        return;
+      }
+      if (!/^01\d{9}$/.test(sender)) {
+        errEl.textContent = "দয়া করে সঠিক ১১ সংখ্যার Sender মোবাইল নম্বর দিন (01XXXXXXXXX)।";
+        errEl.style.display = "block";
+        return;
+      }
+      if (trx.length < 6) {
+        errEl.textContent = "দয়া করে সঠিক Transaction ID (TrxID) লিখুন।";
+        errEl.style.display = "block";
+        return;
+      }
+
+      const order = {
+        id: "ORD-" + Date.now().toString().slice(-6),
+        time: new Date().toLocaleString("bn-BD"),
+        uid,
+        server,
+        category: selectedPkg.category,
+        packageName: selectedPkg.name,
+        price: selectedPkg.price,
+        method: selectedMethod,
+        sender,
+        trx
+      };
+
+      try {
+        const existing = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+        existing.unshift(order);
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(existing.slice(0, 15)));
+      } catch (e) {
+        showToast("Local storage unavailable");
+      }
+
+      const text = [
+        "Assalamu Alaikum BAPPY FREE FIRE TOP UP",
+        `Order ID: ${order.id}`,
+        `UID: ${order.uid} (${order.server})`,
+        `Package: ${order.category} - ${order.packageName}`,
+        `Amount: ৳${formatPrice(order.price)}`,
+        `Method: ${order.method}`,
+        `Sender: ${order.sender}`,
+        `TrxID: ${order.trx}`
+      ].join("\n");
+
+      document.getElementById("receipt-preview").textContent = text;
+      document.getElementById("wa-dispatch-btn").href =
+        `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+      document.getElementById("receipt-box").style.display = "block";
+      renderHistory();
+      showToast("অর্ডার সেভ হয়েছে!");
+    }
+
+    function renderHistory() {
+      const list = document.getElementById("history-list");
+      if (!list) return;
+      let orders = [];
+      try {
+        orders = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+      } catch (e) {
+        orders = [];
+      }
+      if (!orders.length) {
+        list.innerHTML = `<div class="history-item" style="color:var(--muted);">No saved orders yet.</div>`;
+        return;
+      }
+      list.innerHTML = orders.map(o => `
+        <div class="history-item">
+          <div class="history-top">
+            <span>${o.id} • ${o.packageName}</span>
+            <span>৳${formatPrice(o.price)}</span>
+          </div>
+          <div style="color:var(--muted);">UID: ${o.uid} (${o.server}) • ${o.method} • TrxID: ${o.trx}</div>
+        </div>
+      `).join("");
+    }
+
+    function clearHistory() {
+      try {
+        localStorage.removeItem(STORAGE_KEY);
+      } catch (e) {}
+      renderHistory();
+      showToast("হিস্ট্রি ক্লিয়ার করা হয়েছে");
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      renderCatalog();
+      updateSummary();
+      renderHistory();
+    });
+  </script>
+</body>
+</html>
+```
